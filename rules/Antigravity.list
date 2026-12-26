@@ -1,0 +1,41 @@
+# NAME: Antigravity
+# DESC: Google Antigravity（IDE / CLI / Web 端）分流规则
+# AUTHOR: noodlespring
+# REPO: https://github.com/noodlespring/Loon-Config
+# 建议策略: Google（或任意代理组）
+# UPDATED: 2026-12-26
+# TOTAL: 29
+# --- 应用本体 / 官网 / Web 端（Remote Agents、Cloud Projects）---
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity-pa.googleapis.com
+# --- 登录与鉴权 ---
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,www.googleapis.com
+DOMAIN,play.googleapis.com
+DOMAIN,auth.cloud.google
+DOMAIN,sts.googleapis.com
+# --- 语言服务 / 推理入口（个人账号默认走 daily-*）---
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,content-cloudcode-pa.googleapis.com
+DOMAIN,autopush-cloudcode-pa.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
+# --- 更新与安装包 ---
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN-SUFFIX,storage.googleapis.com
+# --- 企业版 / Vertex（个人账号可删）---
+DOMAIN,businessaicode.googleapis.com
+DOMAIN-SUFFIX,aiplatform.googleapis.com
+DOMAIN-SUFFIX,discoveryengine.googleapis.com
+DOMAIN,cloudresourcemanager.googleapis.com
+DOMAIN-SUFFIX,rep.googleapis.com
+DOMAIN-SUFFIX,mtls.googleapis.com
